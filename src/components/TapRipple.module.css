@@ -1,0 +1,38 @@
+.wrapper {
+  display: none;
+}
+
+/* Mirrors the custom cursor's device targeting, inverted: touch-only,
+   never shown alongside the mouse cursor. */
+@media (hover: none) and (pointer: coarse) {
+  .wrapper {
+    display: block;
+  }
+}
+
+.ripple {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  margin-left: -20px;
+  margin-top: -20px;
+  border-radius: 50%;
+  border: 1px solid var(--color-apricot);
+  background: var(--color-apricot-dim);
+  pointer-events: none;
+  z-index: 300;
+  animation: rippleOut 0.6s var(--ease-out) forwards;
+}
+
+@keyframes rippleOut {
+  0% {
+    transform: scale(0.35);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
