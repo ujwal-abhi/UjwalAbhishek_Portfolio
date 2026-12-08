@@ -53,7 +53,7 @@ export default function Contact() {
               viewport={{ once: true }}
               style={{ marginBottom: '2.25rem' }}
             >
-              Open to internships, frontend and Android roles, and interesting
+              Open to internships, full stack, frontend and Android roles, and interesting
               collaborations. The form opens your email client with everything
               pre-filled — or reach me directly below.
             </motion.p>

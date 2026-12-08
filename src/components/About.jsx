@@ -20,7 +20,14 @@ export default function About() {
             className={styles.portraitCol}
           >
             <div className={styles.portraitFrame}>
-              <img src={personal.portrait} alt={`Portrait of ${personal.name}`} />
+              <img
+                src={personal.portrait}
+                alt={`Portrait of ${personal.name}`}
+                width="440"
+                height="550"
+                loading="lazy"
+                decoding="async"
+              />
             </div>
             <ul className={styles.facts}>
               {about.facts.map((fact) => (
@@ -49,7 +56,7 @@ export default function About() {
               viewport={{ once: true }}
               variants={fadeUp}
             >
-              Engineering, with a design habit.
+              Full stack, with a design habit.
             </motion.h2>
 
             <div className={styles.paragraphs}>

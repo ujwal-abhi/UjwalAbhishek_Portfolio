@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
-import { projects } from '../data/portfolioData'
+import { projects, personal } from '../data/portfolioData'
 import ProjectCard from './ProjectCard'
+import MagneticButton from './MagneticButton'
 import styles from './Projects.module.css'
 
 export default function Projects() {
@@ -39,6 +40,23 @@ export default function Projects() {
             <ProjectCard key={project.id} project={project} index={index} />
           ))}
         </div>
+
+        <motion.div
+          className={styles.more}
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+        >
+          <MagneticButton
+            as="a"
+            href={personal.github}
+            target="_blank"
+            rel="noreferrer noopener"
+            variant="secondary"
+          >
+            See more projects on GitHub ↗
+          </MagneticButton>
+        </motion.div>
       </div>
     </section>
   )

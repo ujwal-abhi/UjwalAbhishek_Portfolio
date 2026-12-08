@@ -16,6 +16,8 @@ export default function ProjectCard({ project, index }) {
           src={project.logo}
           alt={`${project.name} logo`}
           className={styles.mediaImg}
+          width="1024"
+          height="1024"
           loading="lazy"
           decoding="async"
         />

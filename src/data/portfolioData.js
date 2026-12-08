@@ -4,30 +4,30 @@
 export const personal = {
   name: 'Ujwal Abhishek',
   title: 'Software Engineer',
-  roles: ['Frontend Developer', 'UI/UX Enthusiast', 'Android Developer'],
+  roles: ['Full Stack Web Developer', 'UI/UX Enthusiast', 'Android Developer'],
   location: 'Mangalore, Karnataka, India',
   email: 'ujwalabhi7@gmail.com',
   phone: '+91 8105463707',
   github: 'https://github.com/ujwal-abhi',
   linkedin: 'https://linkedin.com/in/ujwal-abhishek-21uv28/',
-  portrait: '/portrait.jpg',
+  portrait: '/portrait.webp',
   tagline:
     'I build interfaces that feel considered — where the code holds up and the pixels earn their place.',
   intro:
-    'Software engineer and frontend developer who moves comfortably between design and implementation. I care about the small decisions: spacing, timing, the way a screen responds to a hand.'
+    'Software engineer and full stack web developer who moves comfortably between design and implementation. I care about the small decisions: spacing, timing, the way a screen responds to a hand.'
 }
 
 export const about = {
   heading: 'About',
   paragraphs: [
-    'I\u2019m a Computer Science and Design graduate from Srinivas Institute of Technology, Mangalore, with a practice that sits between engineering and design. Most of my work starts as a sketch in Figma and ends as a working interface \u2014 I like owning that whole distance.',
-    'My background spans frontend web development and native Android engineering. I\u2019ve shipped real-time, AI-integrated tools for civic use, built design systems from first principles, and spent enough time in both React and Jetpack Compose to have opinions about state management in either.',
-    'What keeps me interested is the overlap: applications that solve a real, sometimes unglamorous problem \u2014 a flooded bridge, a confusing ingredient label \u2014 and are still a pleasure to use.'
+    'I\u2019m a full stack web developer and Computer Science and Design graduate from Srinivas Institute of Technology, Mangalore. I build web applications end to end \u2014 React and TypeScript on the front, Node, Express, PostgreSQL and Prisma behind them \u2014 and I like owning the whole path from the first sketch to a deployed product.',
+    'My most complete project, CareerPilot, is a job-search platform with a layered REST API, JWT auth in HTTP-only cookies, rate limiting and CSRF protection, backed by 530+ automated tests. I care about the parts users never see: clean API design, secure authentication, test coverage and keeping the client bundle small.',
+    'A design background shapes how I work on the interface itself \u2014 consistent spacing, considered motion, accessible contrast and layouts that hold up on every screen size. Alongside the web, I\u2019ve built native Android apps with Kotlin and Jetpack Compose, which keeps my thinking grounded in how real people use software.'
   ],
   facts: [
     { label: 'Based in', value: 'Mangalore, India' },
     { label: 'Education', value: 'B.E. Computer Science & Design' },
-    { label: 'Focus', value: 'Frontend + Android + UI/UX' }
+    { label: 'Focus', value: 'Full Stack Web + Android + UI/UX' }
   ]
 }
 
@@ -82,6 +82,22 @@ export const skills = [
 
 export const projects = [
   {
+    id: 'careerpilot',
+    name: 'CareerPilot',
+    logo: '/projects/careerpilot.webp',
+    description:
+      'A full-stack job-search management platform: a Kanban application tracker, resume PDF parsing, rule-based resume-to-job matching, interview prep behind a swappable provider interface, and an analytics dashboard.',
+    tech: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Prisma', 'Tailwind CSS'],
+    features: [
+      'Layered REST API with JWT auth in HTTP-only cookies, bcrypt, rate limiting and CSRF checks',
+      '530+ automated tests, ~91% server coverage',
+      'Deployed on Render with Neon PostgreSQL',
+      'Client bundle cut from 715 kB to 268 kB via code splitting'
+    ],
+    github: 'https://github.com/ujwal-abhi/Career-Pilot',
+    demo: 'https://career-pilot-3ies.onrender.com/'
+  },
+  {
     id: 'grama-sethu',
     name: 'Grama-Sethu',
     logo: '/projects/grama-sethu.webp',
@@ -94,21 +110,6 @@ export const projects = [
       'Interactive Google Maps',
       'Community incident reporting',
       'AI-powered assistant using Gemini'
-    ],
-    github: 'https://github.com/ujwal-abhi',
-    demo: null
-  },
-  {
-    id: 'mindmax',
-    name: 'MindMax',
-    logo: '/projects/mindmax.webp',
-    description:
-      'An AI-powered mental health chatbot delivering supportive, real-time conversations through a responsive web interface, built to feel calm and immediate rather than clinical.',
-    tech: ['Node.js', 'Express.js', 'JavaScript', 'AI API'],
-    features: [
-      'Real-time chat experience',
-      'Secure AI API integration',
-      'Responsive web interface'
     ],
     github: 'https://github.com/ujwal-abhi',
     demo: null
@@ -155,6 +156,7 @@ export const experience = [
 ]
 
 export const certifications = [
+  { name: 'The Complete Full-Stack Web Development Bootcamp', issuer: 'Udemy' },
   { name: 'Figma for UX Design', issuer: 'LinkedIn Learning' },
   { name: 'NoSQL \u2014 MongoDB', issuer: 'IBM Developer Skills Network' }
 ]
